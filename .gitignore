@@ -1,0 +1,20 @@
+# Node modules
+node_modules/
+
+# Backend environment variables
+backend/.env
+
+# Frontend environment variables (Vite)
+frontend/.env
+
+# Logs
+npm-debug.log*
+
+# Build outputs
+backend/dist/
+frontend/dist/
+frontend/build/
+
+# OS generated files
+.DS_Store
+Thumbs.db
